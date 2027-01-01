@@ -1,0 +1,55 @@
+{
+  "palette": {
+    "ribbon": "#102A20",
+    "first-strike": "#3DBB7F",
+    "link-green": "#0B6E45",
+    "green-bar": "#DDF0E0",
+    "paper": "#FFFFFF"
+  },
+  "themes": {
+    "light": {
+      "background": "#FFFFFF",
+      "surface": "#DDF0E0",
+      "text": "#102A20",
+      "text-muted": "#45604F",
+      "link": "#0B6E45",
+      "border": "#C4DCC9",
+      "accent": "#3DBB7F",
+      "button": "#102A20",
+      "button-text": "#FFFFFF",
+      "code-background": "#102A20",
+      "code-text": "#FFFFFF"
+    },
+    "dark": {
+      "background": "#0C1F18",
+      "surface": "#17382B",
+      "text": "#E6F2E9",
+      "text-muted": "#A3BFAC",
+      "link": "#6FD6A3",
+      "border": "#2A4A3C",
+      "accent": "#3DBB7F",
+      "button": "#DDF0E0",
+      "button-text": "#102A20",
+      "code-background": "#07140F",
+      "code-text": "#E6F2E9"
+    }
+  },
+  "contrast": [
+    ["text", "background"],
+    ["text", "surface"],
+    ["text-muted", "background"],
+    ["text-muted", "surface"],
+    ["link", "background"],
+    ["link", "surface"],
+    ["button-text", "button"],
+    ["code-text", "code-background"]
+  ],
+  "fonts": [
+    {"family": "Martian Mono", "weight": 400, "style": "normal", "file": "martian-mono-400.woff2"},
+    {"family": "Martian Mono", "weight": 600, "style": "normal", "file": "martian-mono-600.woff2"},
+    {"family": "Martian Mono", "weight": 800, "style": "normal", "file": "martian-mono-800.woff2"},
+    {"family": "Hanken Grotesk", "weight": 400, "style": "normal", "file": "hanken-grotesk-400.woff2"},
+    {"family": "Hanken Grotesk", "weight": 400, "style": "italic", "file": "hanken-grotesk-400-italic.woff2"},
+    {"family": "Hanken Grotesk", "weight": 700, "style": "normal", "file": "hanken-grotesk-700.woff2"}
+  ]
+}
