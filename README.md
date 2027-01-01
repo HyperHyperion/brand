@@ -5,7 +5,7 @@
 
 # HyperHyperion brand
 
-This repository contains the HyperHyperion logo, icons, colors and fonts.
+This repository contains the logo, icons, colors and fonts of [HyperHyperion](https://github.com/HyperHyperion/core), a mainframe emulator.
 
 The logo is the letter H, printed twice. Mainframe line printers made bold text in this way, and the project name also says "Hyper" twice. The green stripes come from the paper in those printers.
 
