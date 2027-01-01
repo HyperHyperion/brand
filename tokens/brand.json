@@ -9,29 +9,29 @@
   "themes": {
     "light": {
       "background": "#FFFFFF",
-      "surface": "#DDF0E0",
-      "text": "#102A20",
-      "text-muted": "#45604F",
+      "surface": "#F2F3F4",
+      "text": "#1A1C1E",
+      "text-muted": "#565B60",
       "link": "#0B6E45",
-      "border": "#C4DCC9",
+      "border": "#D8DBDE",
       "accent": "#3DBB7F",
       "button": "#102A20",
       "button-text": "#FFFFFF",
-      "code-background": "#102A20",
-      "code-text": "#FFFFFF"
+      "code-background": "#1E2023",
+      "code-text": "#F1F2F3"
     },
     "dark": {
-      "background": "#0C1F18",
-      "surface": "#17382B",
-      "text": "#E6F2E9",
-      "text-muted": "#A3BFAC",
+      "background": "#16181A",
+      "surface": "#222528",
+      "text": "#E8EAEC",
+      "text-muted": "#A7ACB1",
       "link": "#6FD6A3",
-      "border": "#2A4A3C",
+      "border": "#383C41",
       "accent": "#3DBB7F",
       "button": "#DDF0E0",
       "button-text": "#102A20",
-      "code-background": "#07140F",
-      "code-text": "#E6F2E9"
+      "code-background": "#0D0E10",
+      "code-text": "#E8EAEC"
     }
   },
   "contrast": [

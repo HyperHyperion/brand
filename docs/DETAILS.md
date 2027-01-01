@@ -32,11 +32,23 @@ Obey these rules:
 
 | Name | Value | Use |
 | --- | --- | --- |
-| Ribbon | `#102A20` | Text and dark backgrounds |
+| Ribbon | `#102A20` | The second letter in the logo, and buttons |
 | First strike | `#3DBB7F` | The first letter in the logo, and accents |
 | Link green | `#0B6E45` | Links on light backgrounds |
-| Green bar | `#DDF0E0` | Stripes and selected items |
-| Paper | `#FFFFFF` | Light backgrounds |
+| Green bar | `#DDF0E0` | The icon background and the link preview |
+| Paper | `#FFFFFF` | The link preview, and the logo on dark backgrounds |
+
+Pages use neutral colors for the background, text, borders and code. Green is for the logo, links, accents and buttons only.
+
+| Use | Light theme | Dark theme |
+| --- | --- | --- |
+| Page background | `#FFFFFF` | `#16181A` |
+| Stripes and selected items | `#F2F3F4` | `#222528` |
+| Text | `#1A1C1E` | `#E8EAEC` |
+| Secondary text | `#565B60` | `#A7ACB1` |
+| Border | `#D8DBDE` | `#383C41` |
+| Code background | `#1E2023` | `#0D0E10` |
+| Code text | `#F1F2F3` | `#E8EAEC` |
 
 Do not use First strike for text on a light background. Its contrast is too low.
 
@@ -55,7 +67,7 @@ The font files contain Latin characters only. Each font has the SIL Open Font Li
 
 ## Striped paper
 
-`--hh-green-bar-paper` gives the striped background. Use it for a page header or a title area. Do not put it behind body text, code or tables.
+`--hh-green-bar-paper` gives the striped background, in the neutral colors of the theme. Use it for a page header or a title area. Do not put it behind body text, code or tables.
 
 ## Use the styles in a website
 
