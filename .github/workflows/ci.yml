@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  pull_request:
+    # A change to the documents cannot change a built file.
+    paths: [.github/workflows/ci.yml, css/**, fonts/**, icons/**, logo/**, scripts/**, social/**, tokens/**]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  check:
+    name: Check the built files
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: scripts/requirements.txt
+      - name: Install the packages
+        run: pip install -r scripts/requirements.txt
+      - name: Compare the files with a new build
+        run: python3 scripts/build_brand.py --check

@@ -1,0 +1,5 @@
+brotli==1.2.1
+fonttools==4.69.1
+pillow==13.0.0.post1
+resvg_py==0.6.0
+skia-pathops==0.9.2
